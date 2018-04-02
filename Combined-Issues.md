@@ -1,4 +1,4 @@
-  ## Possible Interactions on CLI
+## Possible Interactions on CLI
 1. Create a customer account.
 1. Select active customer.
 1. Add a payment option for a customer.
@@ -9,7 +9,7 @@
 1. Update a product
 1. View stale product
 1. View active customer's revenue report.
-1. See overall prouct popularity
+1. See overall product popularity
 
 ## 12. .travis.yml and explanation
 ## 11. User should see overall product popularity
