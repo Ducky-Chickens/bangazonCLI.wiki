@@ -1,7 +1,9 @@
 ## 12. .travis.yml and explanation
 ## 11. User should see overall product popularity
 **Given** a user wants to see the most popular products in the system
+
 **When** the user selects the corresponding option from the main menu
+
 **Then** the user should see the following report
 
 ```
@@ -24,7 +26,9 @@ Totals:             190         60            $1,902.81
 
 ## 10. User should be able to view the active customer's revenue report
 **Given** a customer requests their overall revenue
+
 **When** the user selects the corresponding option from the main menu
+
 **Then** the user should be presented with the following report
 
 ```
@@ -43,7 +47,9 @@ Total Revenue: $32.07
 
 ## 9. User should be able to view stale products
 **Given** a user wants to see products that aren't selling
+
 **When** the user selects the option to view stale products
+
 **Then** the user should be presented with a list of all products that meet any of the following criteria
 
 1. Has never been added to an order, and has been in the system for more than 180 days
@@ -54,9 +60,13 @@ Total Revenue: $32.07
 
 ## 8. User should be able to update a product
 **Given** a customer wants to update product information in the system
+
 **When** the user selects the option to update a product
+
 **Then** the user should be presented with a numbered list of all of the active customer's product
+
 **And** when one is selected, the title, description, price, and quantity should be displayed
+
 **And** the user can select which one to update
 
 ```
@@ -82,8 +92,11 @@ Enter new price:
 
 ## 7. User should be able to remove a product
 **Given** a customer wants to remove a product from the system
+
 **When** the user selects the option to remove a product
+
 **Then** the user should be presented with a numbered list of all of the active customer's product
+
 **And** when one is selected, it should be deleted from the system if it has not been added to an order yet
 
 ```
@@ -96,8 +109,11 @@ Choose product to delete:
 
 ## 6. User should be able to able to complete a customer order
 **Given** a customer has been made active in the program
+
 **When** the user selects the option to complete an order
+
 **Then** the user should be prompted to choose one of the active customer's payment options
+
 **And** when one is chosen, the payment option should be added to the open order
 
 If no products have been selected yet
@@ -120,8 +136,11 @@ Choose a payment option
 
 ## 5. User should be able to add product to customer order 
 **Given** a customer has been made active in the program
+
 **When** the user selects the option to add a product to the active customer's order
+
 **Then** the user should be prompted with a numbered list of all products
+
 **And** when one is chosen, the product should be added to an order for the active customer
 
 > **Pro tip**: To make it easier to add multiple products, when the user selects a product to add to the customer's order, display the menu of products again. Make sure the last option provides the option to go back to main menu.
@@ -137,14 +156,20 @@ Choose a payment option
 
 ## 4. User should be able to add a product for a customer
 **Given** a customer has been made active in the program
+
 **When** the user selects the option to add a product
+
 **Then** the user should be prompted to enter in all appropriate information for a product
+
 **And** when complete, the product should be added for the active customer
 
 ## 3. User should be able to add a payment option for a customer
 **Given** a customer has been made active in the program
+
 **When** the user selects the option to add a payment type
+
 **Then** the user should be prompted to enter in all appropriate information for a payment type
+
 **And** when complete, the payment type should be added for the active customer
 
 ```bash
@@ -157,8 +182,11 @@ Enter account number
 
 ## 2. User should be able to select who the active Customer is
 **Given** the user needs to perform an action on behalf of a customer
+
 **When** the user selects the option to choose which customer is active
+
 **Then** the user should be presented with a numbered list of all customers
+
 **And** be able to select one of the customers
 
 ```bash
@@ -171,7 +199,9 @@ Which customer will be active?
 
 ## 1. User should be able to create a Customer account
 **Given** a new customer calls with a request for a representative to handle
+
 **When** the user select the option to create a customer account
+
 **Then** the user should be presented with prompts to enter in customer information
 
 ```bash
