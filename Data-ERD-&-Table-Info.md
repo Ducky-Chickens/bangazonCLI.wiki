@@ -1,4 +1,5 @@
 # Data ERD & Table Info
+![Data ERD](https://raw.githubusercontent.com/Ducky-Chickens/bangazonCLI/master/bangazonCLI.png)
 ## Customers Table
 ### Active Customers
 When they have ever placed an order.
