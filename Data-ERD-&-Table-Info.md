@@ -1,5 +1,5 @@
 # Data ERD & Table Info
-## Customers
+## Customers Table
 ### Active Customers
 When they have ever placed an order.
 #### Example SQL
