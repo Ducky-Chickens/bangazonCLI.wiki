@@ -44,6 +44,7 @@ Kite                            1          $5.12
 Marble                          5          $5.52
 
 Total Revenue: $32.07
+```
 
 ## 9. User should be able to view stale products
 **Given** a user wants to see products that aren't selling
@@ -75,8 +76,6 @@ Select a product to update:
 2. Marbles
 3. Refrigerator
 >
-```
-
 ```
 1. Change title "Refrigerator"
 2. Change description "It keeps things cold"
