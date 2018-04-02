@@ -1,7 +1,8 @@
 # Data ERD & Table Info
-## Customers Active
+## Customers
+### Active Customers
 When they have ever placed an order.
-### Example SQL
+#### Example SQL
 If the below returns a value, they are active.
 ```
 SELECT *
